@@ -1,0 +1,24 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: tasklockmicroservice
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/locktaskdb
+#Eureka connexion
+eureka:
+  instance:
+    hostname: localhost
+  client:
+    # Address of the Eureka Server
+    # This is where the service:
+    # - Registers itself
+    # - Discovers other services
+    service-url:
+      defaultZone: http://${eureka.instance.hostname}:8761/eureka/
+#
+#logging:
+#  level:
+#    org.springframework.data.mongodb.core.MongoTemplate: DEBUG

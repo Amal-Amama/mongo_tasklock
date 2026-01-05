@@ -1,0 +1,22 @@
+server:
+  port: 8761
+  #eureka instance config
+eureka:
+  instance:
+    hostname: localhost
+    #eureka client behavior
+  client:
+    #no need that eureka register to itself
+    register-with-eureka: false
+    #no need to discover other services
+    fetch-registry: false
+    #eureka service url
+    service-url:
+       defaultZone: http://${eureka.instance.hostname}:${server.port}/eureka/
+
+
+
+
+
+
+
